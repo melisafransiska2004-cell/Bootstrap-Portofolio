@@ -1,0 +1,14 @@
+/* Style untuk bagian hero / jumbotron */
+.jumbotron {
+  padding: 2rem 1rem;
+  background-color: #e2edff;
+}
+
+/* Tambahan gaya umum bisa ditambahkan */
+body {
+  scroll-behavior: smooth;
+}
+
+#project{
+    background-color: #e2edff;
+}
